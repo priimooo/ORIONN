@@ -56,6 +56,20 @@ a {
   color: #ffffff;
 }
 
+.btn-primary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: 0.7rem 1.4rem;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-radius: var(--radius-full);
+    transition: transform var(--transition), box-shadow var(--transition),
+                background-color var(--transition), border-color var(--transition);
+}
+
 .btn-primary:hover, .botao:hover {
   background-color: #1d64e0;
   transform: translateY(-2px);
