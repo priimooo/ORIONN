@@ -1,65 +1,59 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Início | ORION Technologies</title>
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | ORION Technologies</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="../base.css">
-  <link rel="stylesheet" href="inicio.css">
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="inicio.css">
 </head>
 <body>
 
-     <header class="navbar">
-        <div class="container navbar__inner">
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../Inicio/inicio.html" class="navbar__logo" aria-label="ORION Technologies - página inicial">
+        <svg class="navbar__logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="12" stroke="#2f7bff" stroke-width="2"/>
+          <ellipse cx="16" cy="16" rx="12" ry="5" transform="rotate(-30 16 16)" stroke="#3be0ff" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="3" fill="#3be0ff"/>
+        </svg>
+        <span>ORION <small>Technologies</small></span>
+      </a>
 
-            <a href="../inicio/inicio.html" class="navbar__logo" aria-label="ORION Technologies - página inicial">
-                <svg class="navbar__logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                    <circle cx="16" cy="16" r="12" stroke="#2f7bff" stroke-width="2"/>
-                    <ellipse cx="16" cy="16" rx="12" ry="5" transform="rotate(-30 16 16)" stroke="#3be0ff" stroke-width="1.5"/>
-                    <circle cx="16" cy="16" r="3" fill="#3be0ff"/>
-                </svg>
-                <span>ORION <small>Technologies</small></span>
-            </a>
+      <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="navbar-menu" aria-label="Abrir menu">
+        <span class="navbar__toggle-bar"></span>
+      </button>
 
-            <button class="navbar__toggle" type="button"
-                    aria-expanded="false" aria-controls="navbar-menu" aria-label="Abrir menu">
-                <span class="navbar__toggle-bar"></span>
-            </button>
-
-            <div class="navbar__menu" id="navbar-menu">
-                <nav aria-label="Navegação principal">
-                    <ul class="navbar__links">
-                        <li><a class="navbar__link" href="../Inicio/inicio.html">Início</a></li>
-                        <li><a class="navbar__link" href="../Servicos/servicos.html">Serviços</a></li>
-                        <li><a class="navbar__link" href="../Sobre/sobre.html" aria-current="page">Sobre</a></li>
-                    </ul>
-                </nav>
-                <a class="btn btn-primary"
-                   href="https://wa.me/5581999999999?text=Olá!%20Gostaria%20de%20pedir%20um%20orçamento."
-                   target="_blank" rel="noopener">Pedir orçamento</a>
-            </div>
-
-        </div>
-    </header>
+      <div class="navbar__menu" id="navbar-menu">
+        <nav aria-label="Navegação principal">
+          <ul class="navbar__links">
+            <li><a class="navbar__link" href="../Inicio/inicio.html" aria-current="page">Início</a></li>
+            <li><a class="navbar__link" href="../Servicos/servicos.html">Serviços</a></li>
+            <li><a class="navbar__link" href="../Sobre/sobre.html">Sobre</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary" href="https://wa.me/5581999999999?text=Olá!%20Gostaria%20de%20pedir%20um%20orçamento." target="_blank" rel="noopener">Pedir orçamento</a>
+      </div>
+    </div>
+  </header>
 
   <main>
     <!-- Hero -->
     <section class="hero">
       <div class="container">
         <div class="texto-escuro">
-          <h1>Building <br>Tomorrow, <span>Today</span></h1>
+          <h1 class="muda letra">Building <br>Tomorrow, <span>Today</span></h1>
           <p class="hero-subtitulo"><em>Construindo o amanhã, hoje.</em></p>
           <p class="hero-descricao">
             Desenvolvemos sites, aplicativos, sistemas e automações para empresas, startups e empreendedores que querem transformar uma ideia em um produto seguro, eficiente e pronto pra crescer.
           </p>
         </div>
         <div class="botoes-escuro">
-          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="botao">Pedir orçamento</a>
+          <a href="https://wa.me/5581999999999?text=Olá!%20Gostaria%20de%20pedir%20um%20orçamento." target="_blank" rel="noopener noreferrer" class="botao">Pedir orçamento</a>
           <a href="../Servicos/servicos.html" class="botao botao-secundario">Ver serviços</a>
         </div>
       </div>
@@ -162,7 +156,7 @@
       <div class="container">
         <div class="cta-content">
           <h2>Tem uma ideia? Vamos transformá-la em produto.</h2>
-          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="btn btn-white">Pedir orçamento</a>
+          <a href="https://wa.me/5581999999999?text=Olá!%20Gostaria%20de%20pedir%20um%20orçamento." target="_blank" rel="noopener noreferrer" class="btn btn-white">Pedir orçamento</a>
         </div>
       </div>
     </section>
@@ -181,7 +175,7 @@
         <div>
           <h4>Navegação</h4>
           <ul>
-            <li><a href="../inicio/index.html">Início</a></li>
+            <li><a href="../Inicio/inicio.html">Início</a></li>
             <li><a href="../Servicos/servicos.html">Serviços</a></li>
             <li><a href="../Sobre/sobre.html">Sobre e contato</a></li>
           </ul>

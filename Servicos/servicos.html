@@ -9,13 +9,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../base.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="servicos.css">
 </head>
 <body>
     <header class="navbar">
         <div class="container navbar__inner">
 
-            <a href="../inicio/index.html" class="navbar__logo" aria-label="ORION Technologies - página inicial">
+            <a href="../Inicio/inicio.html" class="navbar__logo" aria-label="ORION Technologies - página inicial">
                 <svg class="navbar__logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
                     <circle cx="16" cy="16" r="12" stroke="#2f7bff" stroke-width="2"/>
                     <ellipse cx="16" cy="16" rx="12" ry="5" transform="rotate(-30 16 16)" stroke="#3be0ff" stroke-width="1.5"/>
@@ -44,7 +44,232 @@
 
         </div>
     </header>
-    <main>
-        <!-- O conteúdo da página de Serviços entra aqui -->
-    </mai
-    <script src="../nav.js"></script
+ 
+  <!-- CABEÇALHO ESCURO -->
+  <header class="hero-header">
+    <div class="container">
+      <h1>Serviços e produtos</h1>
+      <p>Todo projeto começa entendendo o que o cliente precisa e termina com entrega e suporte.</p>
+    </div>
+  </header>
+
+  <!-- SEÇÃO PRINCIPAL DE SERVIÇOS -->
+  <main>
+    <section class="secao-clara">
+      <div class="container">
+        
+        <!-- Card 1: Sites -->
+        <article class="servico-card">
+          <div class="servico-info">
+            <span class="tag-azul">Para empresas que precisam de presença digital</span>
+            <h2>Sites</h2>
+            <p class="descricao">Páginas que apresentam a marca, explicam o serviço e transformam visitas em contatos. Entregamos com o endereço no ar e o cliente sabendo mexer.</p>
+            <p class="preco">A partir de R$ 2.400, prazo de 3 a 5 semanas</p>
+          </div>
+          <div class="servico-lista">
+            <ul>
+              <li>Layout que funciona no computador e no celular</li>
+              <li>Textos e fotos organizados para quem vai ler</li>
+              <li>Formulário ligado ao WhatsApp e ao e-mail</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 2: Aplicativos -->
+        <article class="servico-card">
+          <div class="servico-info">
+            <span class="tag-azul">Para startups com uma ideia de produto</span>
+            <h2>Aplicativos</h2>
+            <p class="descricao">Transformamos a ideia em telas, testamos com gente de verdade e só então programamos. Assim o aplicativo nasce do jeito que o usuário entende.</p>
+            <p class="preco">A partir de R$ 12.000, prazo de 3 a 6 meses</p>
+          </div>
+          <div class="servico-lista">
+            <ul>
+              <li>Desenho das telas antes de programar</li>
+              <li>Versão para Android, iPhone e navegador</li>
+              <li>Atualizações e melhorias depois do lançamento</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 3: Sistemas empresariais -->
+        <article class="servico-card">
+          <div class="servico-info">
+            <span class="tag-azul">Para empresas presas em planilhas</span>
+            <h2>Sistemas empresariais</h2>
+            <p class="descricao">Pedidos, estoque, equipe e relatórios em um lugar só, com cada pessoa vendo o que precisa ver. Migramos os dados das planilhas antigas.</p>
+            <p class="preco">A partir de R$ 9.000, prazo de 2 a 4 meses</p>
+          </div>
+          <div class="servico-lista">
+            <ul>
+              <li>Levantamento do que a empresa já faz hoje</li>
+              <li>Painéis e relatórios para acompanhar o negócio</li>
+              <li>Controle de quem acessa cada informação</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 4: Automações -->
+        <article class="servico-card">
+          <div class="servico-info">
+            <span class="tag-azul">Para equipes com tarefas repetitivas</span>
+            <h2>Automações</h2>
+            <p class="descricao">Ligamos as ferramentas que a empresa já usa para que a informação ande sozinha: o pedido entra, o estoque baixa e o cliente recebe o aviso.</p>
+            <p class="preco">A partir de R$ 1.800 por rotina</p>
+          </div>
+          <div class="servico-lista">
+            <ul>
+              <li>Integração entre sistemas diferentes</li>
+              <li>Avisos automáticos por e-mail e WhatsApp</li>
+              <li>Menos retrabalho e menos erro de digitação</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 5: Consultoria tecnológica -->
+        <article class="servico-card">
+          <div class="servico-info">
+            <span class="tag-azul">Para quem ainda não sabe por onde começar</span>
+            <h2>Consultoria tecnológica</h2>
+            <p class="descricao">Duas semanas olhando como a empresa trabalha hoje, o que já existe e o que vale a pena construir. No fim, um plano com ordem e custo.</p>
+            <p class="preco">R$ 2.000 pelo diagnóstico completo</p>
+          </div>
+          <div class="servico-lista">
+            <ul>
+              <li>Diagnóstico da situação atual</li>
+              <li>Plano do que fazer primeiro e o que pode esperar</li>
+              <li>Acompanhamento das decisões por 3 meses</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- SUBSEÇÃO: COMO TRABALHAMOS -->
+        <div class="como-trabalhamos">
+          <h2>Como trabalhamos</h2>
+          <p class="subtitulo">Quatro etapas, sempre nessa ordem, em qualquer projeto.</p>
+
+          <div class="etapas-grid">
+            <div class="etapa-item">
+              <span class="etapa-tag">Etapa 1</span>
+              <h3>Análise</h3>
+              <p>Uma reunião para entender o problema e um documento com o que será feito.</p>
+            </div>
+
+            <div class="etapa-item">
+              <span class="etapa-tag">Etapa 2</span>
+              <h3>Desenvolvimento</h3>
+              <p>Construção em partes, com uma versão para o cliente ver a cada duas semanas.</p>
+            </div>
+
+            <div class="etapa-item">
+              <span class="etapa-tag">Etapa 3</span>
+              <h3>Entrega</h3>
+              <p>Publicação, treinamento da equipe e manual escrito em linguagem simples.</p>
+            </div>
+
+            <div class="etapa-item">
+              <span class="etapa-tag">Etapa 4</span>
+              <h3>Suporte</h3>
+              <p>Três meses de ajustes inclusos e plano mensal para quem quiser continuar.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO ESCURA: PRODUTOS DIGITAIS PRÓPRIOS -->
+    <section class="secao-escura">
+      <div class="container">
+        <h2>Produtos digitais próprios</h2>
+        <p class="subtitulo">Além dos projetos sob encomenda, mantemos dois produtos que qualquer empresa pode assinar.</p>
+
+        <div class="produtos-grid">
+          <article class="produto-card">
+            <span class="produto-preco">Assinatura mensal, R$ 89</span>
+            <h3>Orion Fluxo</h3>
+            <p>Controle de pedidos para lojas pequenas: o pedido entra pelo WhatsApp, vira uma ficha e o cliente acompanha a entrega por um link.</p>
+          </article>
+
+          <article class="produto-card">
+            <span class="produto-preco">Assinatura mensal, R$ 129</span>
+            <h3>Orion Painel</h3>
+            <p>Junta as vendas de todos os canais em uma tela só, com relatório semanal enviado por e-mail toda segunda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <!-- SEÇÃO: PERGUNTAS FREQUENTES -->
+    <section class="secao-clara">
+      <div class="container">
+        <h2>Perguntas frequentes</h2>
+        <p class="subtitulo">As dúvidas que mais aparecem antes de fechar um projeto.</p>
+
+        <div class="faq-lista">
+          <details class="faq-item" open>
+            <summary>Como é feito o orçamento?</summary>
+            <p>Sem custo. Você conta o que precisa pelo formulário e respondemos em um dia útil com escopo, prazo e valor.</p>
+          </details>
+
+          <details class="faq-item" open>
+            <summary>Como funciona o pagamento?</summary>
+            <p>Metade na assinatura do contrato e metade na entrega. Projetos acima de R$ 10.000 podem ser divididos em até quatro parcelas.</p>
+          </details>
+
+          <details class="faq-item" open>
+            <summary>O site e o sistema ficam comigo?</summary>
+            <p>Ficam. O código e os acessos são entregues no fim do projeto, com o endereço registrado no nome da sua empresa.</p>
+          </details>
+
+          <details class="faq-item" open>
+            <summary>Vocês dão suporte depois da entrega?</summary>
+            <p>Sim. São três meses inclusos para correções. Depois disso há plano mensal de manutenção a partir de R$ 300.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BANNER DE CONTATO (CTA) -->
+  <section class="cta-banner">
+    <div class="container cta-flex">
+      <h2>Não achou o que procurava? Conte o seu caso.</h2>
+      <a href="https://wa.me/5581999999999?text=Olá!%20Gostaria%20de%20pedir%20um%20orçamento." target="_blank" rel="noopener noreferrer" class="btn btn-branco">Falar com a ORION</a>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer id="contato" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ORION Technologies</h4>
+          <p>Building Tomorrow, Today.</p>
+          <p>Rua Padre Carapuceiro, 733, sala 1204</p>
+          <p>Boa Viagem, Recife, PE</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="../Inicio/inicio.html">Início</a></li>
+            <li><a href="../Servicos/servicos.html">Serviços</a></li>
+            <li><a href="../Sobre/sobre.html">Sobre e contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Fale com a gente</h4>
+          <p><a href="mailto:contato@oriontech.com.br">contato@oriontech.com.br</a></p>
+          <p><a href="tel:+5581998124477">(81) 99812-4477</a></p>
+          <p>Segunda a sexta, 9h às 18h</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 ORION Technologies. Projeto da turma Boa Viagem.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../nav.js"></script>
+</body>
+</html>
