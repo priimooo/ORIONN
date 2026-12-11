@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# The site has no root index.html; send visitors to the home page.
+[[redirects]]
+  from = "/"
+  to = "/Inicio/inicio.html"
+  status = 302
