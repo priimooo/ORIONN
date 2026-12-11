@@ -14,6 +14,18 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+.titulo{
+  font-family: "Plus Jakarta Sans", var(--font-sans);
+  font-weight: 800; /* Deixa o traço mais encorpado e arredondado */
+}
+
+.titulo span {
+  background: linear-gradient(90deg, var(--orion-300), var(--accent-400));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
 /* Botões alinhados com o base.css */
 .botao {
   display: inline-flex;
@@ -95,17 +107,22 @@ body {
 
 
 .texto-escuro h1 {
+  /* Use "Plus Jakarta Sans" para moderna/geométrica ou "Nunito" para bem redondinha */
+  font-family: "Plus Jakarta Sans", var(--font-sans);
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 800;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   margin-bottom: 16px;
   color: var(--text);
 }
 
 .texto-escuro h1 span {
-  color: var(--accent-400);
+  background: linear-gradient(90deg, var(--orion-300), var(--accent-400));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
+
 
 .hero-subtitulo {
   font-size: 1.2rem;
